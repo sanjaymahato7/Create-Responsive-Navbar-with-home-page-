@@ -1,0 +1,224 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html{
+    font-size: 62.5%;
+}
+header{
+ height: 8rem;
+ /* box-shadow: 0rem .4rem 1rem black; */
+ background-color:#d1d8e0;
+ opacity: 0.7;
+ width: 100%;
+
+}
+.logo{
+    font-size: 2rem;
+}
+.container{
+        /* this line of code maxwidth is to capture the hole  sreen of the 132rem like left and right side to give automatic gap or margin */
+    max-width: 132rem;
+    margin: auto;
+    height: 8rem;
+ }
+.grid{
+    display: grid;
+
+ }
+
+
+.navbargrid{
+    
+    grid-template-columns: .5fr 1fr;
+        
+    align-items: center;
+            
+    height: 8rem;
+            
+    padding: .3rem 2rem;
+            
+}
+
+nav ul{
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+ 
+    gap: 2rem;
+}
+ a{
+    font-size: 2rem;
+    text-transform: capitalize;
+    text-decoration: none;
+    color: black;
+    
+/*  that is using the nested in css easily */
+    &:hover{
+
+        color:485460;
+        text-decoration: underline;
+    }
+
+}
+/* hombur design  */
+button{
+    padding: 1rem;
+    font-size: 2rem;
+    font-weight: bolder;
+    background-color: black;
+    color: whitesmoke;
+    
+}
+.home-menu{
+    display: none;
+}
+/* apply the media query */
+@media screen and (max-width:998px) {
+    html{
+        font-size: 45.7%;
+    }
+    .mobileweb{
+        display: none;
+    }
+    
+    .home-menu{
+        display: inline-block;
+        text-align: end;
+    }
+    /* that is condition apply that is true than show this style code */
+    .menumobile{
+        position: absolute;
+        top: 10rem;
+        background-color: white;
+        width: 100%;
+        box-shadow:.2rem .2rem 1rem black ;
+        
+    }
+    .menumobile ul{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        & li:first-child{
+           margin-top: 1rem;
+        }
+        &li:last-child{
+            margin-bottom: 1rem;
+        }
+    }
+    /*  this is home seciton desing responsive */
+    .hometext{
+        display: flex;
+        flex-direction: column-reverse;
+        padding: 0;
+        gap: 0rem;
+    }
+    .homeimage{
+        height: 40vh;
+    }
+    .img{
+        width: 20vw;
+        height: auto;
+    }
+}
+
+
+/* NOW HOME SECTION IS DESING STARTING THIS LINE OF CODE IS START  */
+.homecontainer{
+    width: 100vw;
+    background-color: #d1d8e0;
+    height: auto;
+   
+
+}
+.hometext{
+    display: flex;
+    flex-wrap: wrap;
+    /* flex-direction: column-reverse; */
+    align-items: center;
+    justify-content: center;
+    /* padding: 2rem; */
+    gap: 1rem;
+  
+}
+.homedetails{
+    margin: 0rem 0rem 1rem 0rem;
+
+    h1{
+        font-size: 2.4rem;
+        text-transform: capitalize;
+    }
+    p{
+        font-size: 1.7rem;
+        width: 50vw;
+     
+        
+    }
+button{
+    text-transform: capitalize;
+    margin-top: 1rem;
+    border-radius: 2rem;
+    cursor: pointer;
+}
+    
+}
+.homeimage{
+    display: grid;
+    place-items: center;
+    height: 80vh;
+}
+.homeimage img{
+    width: 40rem;
+    height: auto;
+    border-radius: 1rem;
+    box-shadow:   -.8rem 0 1rem gold,  /* Left */
+        .8rem 0 1rem orange,   /* Right */
+        0 -.8rem 1rem green,  /* Top */
+        0 .8rem 1rem red;   /* Bottom */
+  
+
+
+}
+
+
+/* this is footer section style start  */
+.footersection{
+    width: 100vw;
+    height: 10vh;
+    background-color: rgb(35, 33, 33);
+}
+.grid{
+    display: grid;
+
+}
+.gridthreecols{
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: .4rem 1rem;
+    align-items: center;
+    height: 10vh;
+    
+}
+.footercontant{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+.icon{
+    font-size: 3rem;
+    color: blue;
+}
+.footertext{
+    font-size: 1.6rem;
+    text-transform: capitalize;
+    & p:first-child{
+        color: whitesmoke;
+        font-size: 2.3rem;
+        font-weight: bolder;
+    }
+    & p:last-child{
+        color: white;
+        opacity: .7;
+    }
+}
